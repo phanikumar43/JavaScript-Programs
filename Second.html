@@ -1,0 +1,24 @@
+<html>
+<head>
+    <title>Second JS Program</title>
+</head>
+<body>
+
+<input type="text" name="firstname" id="firstname" placeholder="FIRST NAME">
+<p id="para1"></p>
+<button type="button" onclick="display()">CLICK</button>
+<script>
+    function display() {
+        var firstname= document.getElementById("firstname").value;
+        if(firstname==""){
+            document.getElementById("para1").innerHTML="First Name is required";
+            document.getElementById("para1").style.color="red";
+        }
+        else{
+            document.getElementById("para1").innerHTML=firstname;
+            document.getElementById("para1").style.color = "green";
+        }
+    }
+</script>
+</body>
+</html>
