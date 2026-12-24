@@ -1,0 +1,43 @@
+<!--1.Login Check using Promise
+
+Problem Statement:
+A user is trying to login. Check if the password is correct using a Promise.
+
+Input:
+let password = "12345";
+let correctPassword = "12345";
+
+Task:
+1. Create a Promise named checkLogin.
+2. If password is same as correctPassword, call resolve("Login Successful").
+3. Else, call reject("Wrong Password").
+4. Use .then() to print success message.
+5. Use .catch() to print error message.
+-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let password=12345;
+        let correctPassword=1235;
+        let checkLogin=new Promise((resolve, reject)=>{
+            if(password==correctPassword){
+                resolve("Login Successful");
+            }else{
+                reject("Wrong Password");
+            }
+        });
+        checkLogin
+        .then((message)=>{
+            console.log(message);
+        }).catch((error)=>{
+            console.log(error);
+        });
+    </script>
+</body>
+</html>
