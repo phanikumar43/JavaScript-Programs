@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Execution Context-1</title>
+</head>
+<body>
+    <script>
+        let a=12;
+        var b;
+        console.log(display());
+
+        function display(){
+            let a=100;
+            let c=a*show();
+            return c;
+        }
+
+        function show(){
+            let d=100;
+            return d+100;   
+        }
+    </script>
+</body>
+</html>
