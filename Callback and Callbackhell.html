@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        loadScript(function(){
+            disp();
+        });
+
+    function loadScript(callback){
+    let myscript= document.createElement('script');
+    myscript.src="./MyScript.js";
+    document.head.append(myscript);
+    myscript.onload = () => callback();
+    }
+    </script>
+</body>
+</html>
